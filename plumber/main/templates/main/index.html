@@ -1,0 +1,798 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}AusPlumb | Modern Plumbing & Emergency Services{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <span class="tagline">✨ Next-Gen Plumbing Solutions</span>
+            <h1>Fast, Reliable Plumbing Services Across Australia</h1>
+            <p>Don't let a leak ruin your day. Experience premium 24/7 plumbing support powered by real-time booking and smart scheduling.</p>
+            <div class="hero-actions">
+                <a href="#booking" class="btn btn-primary btn-large">Schedule Online</a>
+                <a href="tel:1800758623" class="btn btn-secondary btn-large"><i class="fa-solid fa-phone"></i> Call 1800 PLUMBER</a>
+            </div>
+        </div>
+        
+        <!-- Modern Professional Carousel Frame -->
+        <div class="hero-visual carousel-container">
+            <div class="carousel-wrapper">
+                <div class="carousel-slide active" style="background-image: url('https://desiplumbers.com.au/wp-content/uploads/2024/08/kitchen-plumber-1536x1126-1.webp');">
+                    <div class="carousel-overlay"></div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://www.merchantsfleet.com/wp-content/uploads/2025/02/Fleet-plumbers.jpg');">
+                    <div class="carousel-overlay"></div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://envirosight.com/wp-content/uploads/2021/07/laser_main-2-scaled.jpg');">
+                    <div class="carousel-overlay"></div>
+                </div>
+            </div>
+            
+            <!-- Sleek Slide Navigation Indicators -->
+            <div class="carousel-dots">
+                <span class="dot active" onclick="setSlide(0)"></span>
+                <span class="dot" onclick="setSlide(1)"></span>
+                <span class="dot" onclick="setSlide(2)"></span>
+            </div>
+
+            <!-- Elevated Trust Badge Layer -->
+            <div class="floating-card">
+                <i class="fa-solid fa-circle-check text-success"></i>
+                <div>
+                    <h4>99.8% On-Time</h4>
+                    <p>Guaranteed response rate</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Elite Clean About Section -->
+<section id="about" class="about-section">
+    <div class="container">
+        <!-- Structural Upper Layout: Split Title & Subtext -->
+        <div class="about-header-grid">
+            <div class="header-left">
+                <span class="tagline-pill">NATIONWIDE COVERAGE</span>
+                <h2>Need a plumber?<br>You can depend on <span class="highlight-text">Laser</span></h2>
+            </div>
+            <div class="header-right">
+                <p class="lead-paragraph">
+                    Laser Plumbing is a premier nationwide company offering elite service streams and quality workmanship throughout Australia. Backed by central management, every branch remains locally owned and operated.
+                </p>
+            </div>
+        </div>
+
+        <!-- Structural Middle Layout: Asymmetric Media & Statement Grid -->
+        <div class="about-display-grid">
+            <div class="display-image-wrapper">
+                <div class="display-image"></div>
+                <div class="floating-trust-tag">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>Every Australian Suburb Covered</span>
+                </div>
+            </div>
+            
+            <div class="display-statement-card">
+                <div class="statement-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+                <h3>"Whether working for residential builders, commercial enterprises, industrial developments, or local homeowners, we consistently exceed parameters."</h3>
+                <span class="statement-author">Laser National Management</span>
+            </div>
+        </div>
+
+        <!-- Structural Lower Layout: Feature Grid -->
+        <div class="about-features-row">
+            <div class="feature-card-clean">
+                <div class="f-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="f-content">
+                    <h4>Huge Network Advantages</h4>
+                    <p>Our massive nationwide contractor structure guarantees ultra-consistent commercial pricing scales and locked-in service metrics.</p>
+                </div>
+            </div>
+
+            <div class="feature-card-clean">
+                <div class="f-icon"><i class="fa-solid fa-clock"></i></div>
+                <div class="f-content">
+                    <h4>Punctual Delivery Always</h4>
+                    <p>Highly skilled, fully vetted trade technicians arriving exactly on schedule, minimizing operational downtime.</p>
+                </div>
+            </div>
+
+            <div class="feature-card-clean">
+                <div class="f-icon"><i class="fa-solid fa-house-chimney-crack"></i></div>
+                <div class="f-content">
+                    <h4>Locally Owned Footprint</h4>
+                    <p>Get the absolute speed and passion of a dedicated local business owner combined with structural enterprise-level backup.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Elite Finance/Offer Promotion Section -->
+<section class="finance-promo-section">
+    <div class="container">
+        <!-- Layout Upper Frame: Dual Column Content Header -->
+        <div class="promo-header">
+            <div class="header-left-block">
+                <span class="badge-pill-orange">💰 $0 Deposit Finance Available</span>
+                <h2>Get it fixed today.<br>Pay it off down the track.</h2>
+            </div>
+            <div class="header-right-block">
+                <p>Plumbing emergencies don't wait for payday. We've partnered with premium Australian financing systems to make sure you can safeguard your home assets instantly with zero upfront financial stress.</p>
+            </div>
+        </div>
+
+        <!-- Layout Lower Frame: Triple Column Interactive Cards -->
+        <div class="promo-cards-grid">
+            
+            <!-- Card 01 -->
+            <div class="promo-card">
+                <div class="card-num-watermark">01</div>
+                <div class="card-icon-box">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3>Fix It Now</h3>
+                <p>Don’t put your critical home repairs and mechanical upgrades off any longer. Protect your asset values instantly.</p>
+            </div>
+
+            <!-- Card 02 -->
+            <div class="promo-card prominent-accent">
+                <div class="card-num-watermark">02</div>
+                <div class="card-icon-box">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <h3>Pay Later</h3>
+                <p>Our licensed technicians start operations on your residential systems today, and you can pay the balance comfortably down the road.</p>
+            </div>
+
+            <!-- Card 03 -->
+            <div class="promo-card">
+                <div class="card-num-watermark">03</div>
+                <div class="card-icon-box">
+                    <i class="fa-solid fa-percent"></i>
+                </div>
+                <h3>No Interest</h3>
+                <p>Pay the structural work completely off over manageable weekly or fortnightly installments—completely **interest-free**.</p>
+            </div>
+
+        </div>
+
+        <!-- Call to Action Footer Row -->
+        <div class="promo-action-row">
+            <p>Ready to check your instant pre-approval terms? It takes less than 60 seconds.</p>
+            <a href="#booking" class="btn btn-accent-glow">Find Out More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Elite Residential & Commercial Services Split Segment -->
+<section id="services-tabs" class="services-tab-section">
+    <div class="container">
+        
+        <!-- Section Header Structure -->
+        <div class="section-header-clean">
+            <span class="tagline-pill-blue">📋 Comprehensive Solutions</span>
+            <h2>Tailored Infrastructure Services</h2>
+            <p>Select your division to explore premium, asset-compliant plumbing networks designed across Australia.</p>
+        </div>
+
+        <!-- Custom UX Division Toggle Buttons (Cleaned & Native) -->
+        <div class="tab-switcher-container">
+            <button class="tab-btn active" data-target="residential-panel">
+                <i class="fa-solid fa-house"></i> Residential Home Systems
+            </button>
+            <button class="tab-btn" data-target="commercial-panel">
+                <i class="fa-solid fa-building-office"></i> Commercial Operations
+            </button>
+        </div>
+
+        <!-- PANEL 01: RESIDENTIAL ARCHITECTURE -->
+        <div id="residential-panel" class="tab-panel active">
+            <div class="panel-intro-grid">
+                <div class="intro-left">
+                    <h3>Need a home plumber?</h3>
+                    <p>At Laser Plumbing, our local structural members provide seamless engineering and workmanship for your brand-new home design, architectural modern renovations, or general preventative maintenance schedules.</p>
+                </div>
+                <div class="intro-right">
+                    <span class="highlight-stat"><i class="fa-solid fa-check-double"></i> Verified Premium Australian Workmanship</span>
+                </div>
+            </div>
+
+            <!-- Modern Fluid 2026 Icon Matrix Grid -->
+            <div class="services-matrix">
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h4>Home Maintenance</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h4>New House Design & Install</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-wind"></i></div>
+                    <h4>HVAC & Heat Pumps</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                    <h4>In-Slab & Central Heating</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                    <h4>Fire Sprinkler Systems</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h4>Eco Solar & Rainwater</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h4>Roofing & Drain Clearing</h4>
+                </div>
+                <div class="matrix-item">
+                    <div class="m-icon"><i class="fa-solid fa-fire"></i></div>
+                    <h4>Gas Fitting & Flow Installs</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 02: COMMERCIAL ARCHITECTURE -->
+        <div id="commercial-panel" class="tab-panel">
+            <div class="panel-intro-grid">
+                <div class="intro-left">
+                    <h3>Dependable Support for Businesses</h3>
+                    <p>We understand what corporate entities require. We deliver the highest levels of structural responsiveness, strict compliance auditing, live online job-tracking architectures, and transparent cloud reporting pipelines.</p>
+                </div>
+                <div class="intro-right">
+                    <span class="highlight-stat stat-orange"><i class="fa-solid fa-shield-halved"></i> 100% Asset Compliance Guaranteed</span>
+                </div>
+            </div>
+
+            <!-- Modern Fluid 2026 Icon Matrix Grid -->
+            <div class="services-matrix">
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h4>Scheduled Maintenance</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h4>Emergency Fault Finding</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h4>Project Management</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h4>Sanitary & Drainage Design</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <h4>Backflow Prevention</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h4>Industrial Gas Fitting</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-bore-hole"></i></div>
+                    <h4>Commercial Drain Clearing</h4>
+                </div>
+                <div class="matrix-item commercial-style">
+                    <div class="m-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h4>Water Harvesting Solutions</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- High-Contrast Premium Trust Showcase Section -->
+<section class="premium-trust-showcase">
+    <div class="glow-ambient-orb-1"></div>
+    <div class="glow-ambient-orb-2"></div>
+
+    <div class="container trust-premium-wrapper">
+        
+        <!-- Left Side: Cinematic Copy & Neon Action Block -->
+        <div class="showcase-content-pane">
+            <div class="badge-status-glow">
+                <span class="pulse-dot"></span> 24/7 Rapid Response Active Across Australia
+            </div>
+            
+            <h2 class="hero-split-title">
+                Plumbers That <br>
+                <span class="text-gradient-neon">The Locals Trust.</span>
+            </h2>
+            
+            <p class="showcase-desc">
+                Finding a reliable local technician shouldn't feel like a gamble. **Service Today** strips away the stress with master-class craftsmanship, transparent diagnostics, and a fleet that is always on standby near you.
+            </p>
+
+            <!-- High-Impact Glassmorphic Hotline Button -->
+            <a href="tel:1300820715" class="glass-hotline-anchor">
+                <div class="hotline-icon-wrapper">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="hotline-text-pane">
+                    <span class="hotline-sub">Emergency? Call Anytime (Toll-Free)</span>
+                    <span class="hotline-main">1300 820 715</span>
+                </div>
+                <div class="hotline-arrow-effect">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </a>
+        </div>
+
+        <!-- Right Side: Floating Cyber-Grid Metric Cards -->
+        <div class="showcase-matrix-pane">
+            
+            <!-- Card 1: Shield -->
+            <div class="cyber-metric-card">
+                <div class="card-glow-border"></div>
+                <div class="cyber-card-inner">
+                    <div class="cyber-icon neon-blue"><i class="fa-solid fa-id-card-clip"></i></div>
+                    <div class="cyber-text">
+                        <h4>Fully Licensed & Insured</h4>
+                        <p>Total structural compliance and asset defense.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: 24/7 -->
+            <div class="cyber-metric-card">
+                <div class="card-glow-border"></div>
+                <div class="cyber-card-inner">
+                    <div class="cyber-icon neon-purple"><i class="fa-solid fa-business-time"></i></div>
+                    <div class="cyber-text">
+                        <h4>Available 24/7</h4>
+                        <p>Immediate rolling deployment, day or night.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Warranty -->
+            <div class="cyber-metric-card">
+                <div class="card-glow-border"></div>
+                <div class="cyber-card-inner">
+                    <div class="cyber-icon neon-gold"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="cyber-text">
+                        <h4>Lifetime Labour Warranty</h4>
+                        <p>Guaranteed craftsmanship backend protection.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Trucks -->
+            <div class="cyber-metric-card">
+                <div class="card-glow-border"></div>
+                <div class="cyber-card-inner">
+                    <div class="cyber-icon neon-cyan"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    <div class="cyber-text">
+                        <h4>Fully Stocked Trucks</h4>
+                        <p>First-visit fix rates powered by mobile parts inventory.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Full Width Pricing -->
+            <div class="cyber-metric-card grid-col-span-2">
+                <div class="card-glow-border"></div>
+                <div class="cyber-card-inner row-layout">
+                    <div class="cyber-icon neon-orange"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    <div class="cyber-text">
+                        <h4>Trusted Upfront Pricing</h4>
+                        <p>Fixed quotes mapped straight out before diagnostics begin. Clear paths with absolutely zero surprises.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Production-Grade Services Engine & Dynamic Booking Module -->
+<section id="services-showcase" class="premium-services-section">
+    <div class="container services-split-layout">
+        
+        <!-- COLUMN 1: STICKY INJECTOR BOOKING CARD -->
+        <div class="booking-sticky-sidebar">
+            <div class="booking-glass-card">
+                <div class="card-header-pulse">
+                    <span class="live-indicator"><span class="dot-pulse"></span> Dynamic Scheduling Open</span>
+                    <h3>Make A Booking Now</h3>
+                    <p>Select your operational track below to reserve an instant priority dispatch window.</p>
+                </div>
+
+                <form class="booking-native-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="service-select">What kind of service do you need?</label>
+                        <div class="select-wrapper">
+                            <select id="service-select" name="service_type" required>
+                                <option value="" disabled selected>- Select Your Service -</option>
+                                <option value="plumbing">🚰 Plumbing & Drainage Systems</option>
+                                <option value="electrical">⚡ Electrical Infrastructure</option>
+                                <option value="hvac">❄️ Heating & Cooling (HVAC)</option>
+                                <option value="hot-water">🔥 Hot Water Engineering</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="booking-submit-btn">
+                        <span>Initialize Priority Response</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div class="card-footer-trust">
+                    <p><i class="fa-solid fa-shield-halved"></i> 100% Satisfaction Guarantee Secured</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- COLUMN 2: PREMIUM BENTO GRID SERVICES LIST -->
+        <div class="services-bento-stream">
+            <div class="stream-header">
+                <span class="tagline-pill-blue">🛠️ Precision Craftsmanship</span>
+                <h2>Our Plumbing Services Include</h2>
+                <p>Over 50 years of combined engineering expertise deployed instantly to your location.</p>
+            </div>
+
+            <div class="bento-grid-matrix">
+                
+                <!-- Card 1: Blocked Drains -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-red"><i class="fa-solid fa-bore-hole"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Blocked Drains</h4>
+                        <p>Utilizing the latest diagnostic drain clearing technology and high-pressure jetting to clear blockages today.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Hot Water -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-orange"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Hot Water Systems</h4>
+                        <p>Repair, replacement, and servicing for all storage and instantaneous models: Gas, Electric, Heat Pump, and Solar.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Gas Fitting -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-blue"><i class="fa-solid fa-fire"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Gas Fitting</h4>
+                        <p>Fully licensed gasfitters handling Natural Gas and LPG installations, appliance repairs, and leak detection pipelines.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Leaking Taps -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-cyan"><i class="fa-solid fa-faucet"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Leaking Taps</h4>
+                        <p>Expert tap repairs and modern component replacements executed on the spot via our fully stocked mobile warehouses.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 5: Toilet Repairs -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-purple"><i class="fa-solid fa-toilet"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Toilet Repairs</h4>
+                        <p>Comprehensive troubleshooting and rebuilding of all major brand cisterns, bowls, and smart-toilet hardware interfaces.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Backflow Prevention -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-green"><i class="fa-solid fa-rotate-left"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Backflow Prevention</h4>
+                        <p>Fully certified testing, annual authority lodgements, structural deployments, and system containment valves.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 7: Leaking Pipes -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-navy"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Leaking Pipes</h4>
+                        <p>Advanced non-invasive thermal and acoustic trace leak detection alongside surgical structural burst line repairs.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 8: Roof & Gutter Repairs -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-gold"><i class="fa-solid fa-cloud-showers-heavy"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Roof & Gutter Repairs</h4>
+                        <p>Specialized commercial roof plumbing assessments, downpipe realignments, and flashing replacements.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 9: Pipe Relining -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-emerald"><i class="fa-solid fa-pipe-valve"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Pipe Relining</h4>
+                        <p>No-dig trenchless structural lining configurations that save your landscape while fixing sub-surface structural pipes.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 10: Leaking Showers -->
+                <div class="bento-card-item">
+                    <div class="bento-icon-wrapper bento-rose"><i class="fa-solid fa-shower"></i></div>
+                    <div class="bento-inner-content">
+                        <h4>Leaking Showers</h4>
+                        <p>Advanced electronic moisture tracking and targeted shower membrane restorations to fix hidden leaks quickly.</p>
+                        <a href="#" class="bento-link">Find Out More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- High-Impact Structural Advantage & Authority Section -->
+<section id="why-choose-us" class="advantage-showcase-section">
+    <div class="container advantage-grid-wrapper">
+        
+        <!-- LEFT COLUMN: AUTHORED TRUST & BADGE PANEL -->
+        <div class="authority-badge-panel">
+            <span class="tagline-pill-orange">🛡️ Built On Reputation</span>
+            <h2>Why Should You Choose Service Today?</h2>
+            <p>We combine elite engineering standards, complete operational clarity, and official industry credentials to protect your property investment assets.</p>
+            
+            <!-- Master Plumbers Verified Network Badge Frame -->
+            <div class="master-plumber-seal-card">
+                <div class="seal-icon-frame">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <div class="seal-meta">
+                    <span class="seal-status">Verified Safe Network</span>
+                    <h4>Proud Active Member of the Master Plumbers Network</h4>
+                    <p>Strictly vetted for rigorous industrial quality compliance and elite code standards.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: THREE COMPOSITE VALUE DRIVERS -->
+        <div class="value-drivers-stack">
+            
+            <!-- Driver 1: Licensed Experts -->
+            <div class="driver-row-card">
+                <div class="driver-num">01</div>
+                <div class="driver-icon bg-gradient-blue"><i class="fa-solid fa-user-shield"></i></div>
+                <div class="driver-content">
+                    <h3>Licensed & Highly Skilled Professionals</h3>
+                    <p>Deploying a fully vetted team of credentialed master technicians capable of diagnosing, managing, and resolving any structural plumbing challenge on your property.</p>
+                </div>
+            </div>
+
+            <!-- Driver 2: Lifetime Workmanship -->
+            <div class="driver-row-card">
+                <div class="driver-num">02</div>
+                <div class="driver-icon bg-gradient-emerald"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div class="driver-content">
+                    <h3>Lifetime Workmanship Warranty</h3>
+                    <p>We back our specialists with an ironclad, structural lifetime guarantee. In the extremely rare event of a workflow tracking error, your repairs are 100% covered instantly.</p>
+                </div>
+            </div>
+
+            <!-- Driver 3: Upfront Rates -->
+            <div class="driver-row-card">
+                <div class="driver-num">03</div>
+                <div class="driver-icon bg-gradient-amber"><i class="fa-solid fa-receipt"></i></div>
+                <div class="driver-content">
+                    <h3>Fixed Upfront Transparent Pricing</h3>
+                    <p>Eliminate unexpected billing surprises. We enforce absolute transparent fixed quotes calculated systematically by the exact job scope before any infrastructure works begin.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Live Operations Fleet Metric Ribbon -->
+<section class="live-metrics-ribbon">
+    <div class="container metrics-flex-wrap">
+        
+        <div class="metric-ribbon-card">
+            <div class="m-ribbon-icon color-blue"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="m-ribbon-data">
+                <span class="m-counter">48+</span>
+                <span class="m-label">Active Response Vehicles</span>
+            </div>
+        </div>
+
+        <div class="metric-ribbon-card">
+            <div class="m-ribbon-icon color-green"><i class="fa-solid fa-house-shield"></i></div>
+            <div class="m-ribbon-data">
+                <span class="m-counter">15k+</span>
+                <span class="m-label">Australian Properties Secured</span>
+            </div>
+        </div>
+
+        <div class="metric-ribbon-card">
+            <div class="m-ribbon-icon color-orange"><i class="fa-solid fa-clock"></i></div>
+            <div class="m-ribbon-data">
+                <span class="m-counter">&lt; 45m</span>
+                <span class="m-label">Average Emergency Response</span>
+            </div>
+        </div>
+
+        <div class="metric-ribbon-card">
+            <div class="m-ribbon-icon color-gold"><i class="fa-solid fa-star"></i></div>
+            <div class="m-ribbon-data">
+                <span class="m-counter">4.9/5</span>
+                <span class="m-label">Verified Google Authority Rating</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Structural Risk Elimination Engine -->
+<section id="trust-guarantees" class="risk-reversal-section">
+    <div class="container">
+        
+        <div class="trust-center-header">
+            <span class="trust-badge-pill"><i class="fa-solid fa-shield-checkmark"></i> ZERO-RISK GUARANTEE</span>
+            <h2>We’ve Eliminated Every Fear of Hiring a Plumber</h2>
+            <p>Most people dread calling a tradesperson because of hidden bills, poor workmanship, or waiting around for hours. Here is exactly how we protect you:</p>
+        </div>
+
+        <div class="guarantee-signature-grid">
+            
+            <!-- Guarantee 1: Financial Protection -->
+            <div class="guarantee-premium-card">
+                <div class="g-card-icon-wrap bg-soft-orange">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div class="g-card-body">
+                    <h3>Fixed Price Protection</h3>
+                    <p class="g-subtext">No hidden surprises, no hourly billing padding.</p>
+                    <p class="g-desc">We calculate your quote down to the cent using precise system diagnostics <strong>before a single tool touches your property</strong>. If the job takes longer than expected, we absorb the cost. You pay exactly what was signed off on.</p>
+                    <div class="g-policy-foot"><i class="fa-solid fa-file-contract"></i> Upfront Bound Agreement</div>
+                </div>
+            </div>
+
+            <!-- Guarantee 2: Workmanship Protection -->
+            <div class="guarantee-premium-card">
+                <div class="g-card-icon-wrap bg-soft-blue">
+                    <i class="fa-solid fa-infinity"></i>
+                </div>
+                <div class="g-card-body">
+                    <h3>Ironclad Lifetime Workmanship</h3>
+                    <p class="g-subtext">Defects are completely covered for life.</p>
+                    <p class="g-desc">Every line adjustment, drain clearance, and component installation is protected by a structural lifetime warranty. If a repair fails due to installation quality, we deploy a vehicle to fix it immediately at <strong>zero cost to you</strong>.</p>
+                    <div class="g-policy-foot"><i class="fa-solid fa-stamp"></i> Underwritten Warranty Policy</div>
+                </div>
+            </div>
+
+            <!-- Guarantee 3: Licensing & Network Authority -->
+            <div class="guarantee-premium-card">
+                <div class="g-card-icon-wrap bg-soft-navy">
+                    <i class="fa-solid fa-building-shield"></i>
+                </div>
+                <div class="g-card-body">
+                    <h3>Master Plumbers Verified</h3>
+                    <p class="g-subtext">Strictly vetted compliance standards.</p>
+                    <p class="g-desc">We are active, verified members of the <strong>Master Plumbers Network</strong>. Every dispatched technician holds full regulatory credentials, clear background checks, and maximum liability coverage to secure your property investment assets.</p>
+                    <div class="g-policy-foot"><i class="fa-solid fa-id-card-clip"></i> License Checked & Verified</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="booking" class="booking-section">
+    <div class="container form-container">
+        <div class="section-header">
+            <h2>Instant Smart Booking</h2>
+            <!-- <p>Fill out the form below to book an engineer. Your request passes directly into our automated system.</p> -->
+        </div>
+        
+        <div id="form-alert" class="alert hidden"></div>
+
+        <form id="api-booking-form" class="modern-form">
+            {% csrf_token %}
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="full_name">Your Full Name</label>
+                    <input type="text" id="full_name" name="full_name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0412 345 678" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="service_type">Required Service</label>
+                    <select id="service_type" name="service_type" required>
+                        <option value="">-- Select Option --</option>
+                        <option value="emergency">Emergency Callout</option>
+                        <option value="hot_water">Hot Water Service</option>
+                        <option value="blocked_drains">Blocked Drains</option>
+                        <option value="general">General Maintenance</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="postcode">Australian Postcode</label>
+                    <input type="text" id="postcode" name="postcode" placeholder="4000" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="message">Briefly Describe Your Issue</label>
+                <textarea id="message" name="message" rows="4" placeholder="E.g., Kitchen tap dripping continuously..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Submit Secure Request</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Modern Fetch API connection designed to talk to Django & auto-trigger n8n Webhooks
+    document.getElementById('api-booking-form').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const alertBox = document.getElementById('form-alert');
+        const formData = new FormData(this);
+        
+        // Convert entries directly to clean JSON structure
+        const data = Object.fromEntries(formData.entries());
+        
+        alertBox.className = 'alert alert-info';
+        alertBox.textContent = 'Processing your smart request...';
+        alertBox.classList.remove('hidden');
+
+        try {
+            // Note: Change '/api/bookings/' to your verified Django rest framework endpoint
+            const response = await fetch('/api/bookings/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRFToken': data.csrfmiddlewaretoken
+                },
+                body: JSON.stringify(data)
+            });
+
+            if (response.ok) {
+                alertBox.className = 'alert alert-success';
+                alertBox.textContent = '🎉 Awesome! Booking successfully sent. A technician will text you shortly.';
+                this.reset();
+            } else {
+                throw new Error('Server returned error response code.');
+            }
+        } catch (error) {
+            alertBox.className = 'alert alert-danger';
+            alertBox.textContent = '⚠️ System error. Please try again or call us directly.';
+        }
+    });
+</script>
+{% endblock %}

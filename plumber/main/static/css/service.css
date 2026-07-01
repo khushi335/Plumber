@@ -1,0 +1,338 @@
+/* ==========================================================================
+   2026 PREMIUM SERVICES ARCHITECTURE & INTERACTIVE LAYOUT ENGINE
+   ========================================================================== */
+
+:root {
+    --primary-core: #0a2540;
+    --accent-burnt: #ff6b35;
+    --electric-blue: #007bff;
+    --emerald-vivid: #10b981;
+    --text-slate: #486581;
+    --bg-matte: #f8fafc;
+    --radius-premium: 20px;
+    --soft-border: rgba(10, 37, 64, 0.05);
+    --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 1. ASYMMETRICAL SERVICES HERO DECK */
+.services-hero-deck {
+    padding: 140px 0 100px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--soft-border);
+}
+
+.hero-deck-wrapper {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.fleet-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.06);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--emerald-vivid);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.hero-deck-intel h1 {
+    font-size: 50px;
+    font-weight: 800;
+    color: var(--primary-core);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.hero-deck-lead {
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--text-slate);
+    margin-bottom: 0;
+}
+
+/* High-Impact Action Highlight Card Box */
+.quick-callout-card {
+    background: var(--primary-core);
+    border-radius: var(--radius-premium);
+    padding: 40px;
+    color: #ffffff;
+    box-shadow: 0 30px 60px rgba(10, 37, 64, 0.08);
+}
+
+.callout-tag {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-burnt);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.quick-callout-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.quick-callout-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #94a3b8;
+    margin-bottom: 28px;
+}
+
+.primary-btn-accent {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-burnt);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 10px;
+    transition: var(--transition-smooth);
+}
+
+.primary-btn-accent:hover {
+    background: #ffffff;
+    color: var(--primary-core);
+    transform: translateY(-2px);
+}
+
+/* 2. TAB CONTROLLER MATRIX STRIP */
+.services-interactive-matrix {
+    padding: 120px 0;
+    background-color: var(--bg-matte);
+}
+
+.matrix-control-deck {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 64px;
+}
+
+.segment-tab-btn {
+    background: #ffffff;
+    border: 1px solid var(--soft-border);
+    border-radius: 16px;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+    transition: var(--transition-smooth);
+}
+
+.segment-tab-btn i {
+    font-size: 24px;
+    color: var(--text-slate);
+    transition: var(--transition-smooth);
+}
+
+.btn-lbl strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-core);
+}
+
+.btn-lbl span {
+    display: block;
+    font-size: 12px;
+    color: var(--text-slate);
+    margin-top: 2px;
+}
+
+.segment-tab-btn.active {
+    border-color: var(--electric-blue);
+    box-shadow: 0 16px 32px rgba(0, 123, 255, 0.05);
+    background: var(--primary-core);
+}
+
+.segment-tab-btn.active i {
+    color: var(--accent-burnt);
+}
+
+.segment-tab-btn.active .btn-lbl strong { color: #ffffff; }
+.segment-tab-btn.active .btn-lbl span { color: #94a3b8; }
+
+/* 3. CAPABILITY PANELS GRID SYSTEM */
+.matrix-panel-node {
+    display: none;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.matrix-panel-node.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.panel-intro-block {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 48px;
+    border-bottom: 1px solid rgba(10, 37, 64, 0.08);
+    padding-bottom: 32px;
+}
+
+.tagline-pill-blue {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--electric-blue);
+    background: rgba(0, 123, 255, 0.06);
+    padding: 5px 12px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.tagline-pill-orange {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-burnt);
+    background: rgba(255, 107, 53, 0.06);
+    padding: 5px 12px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.panel-intro-block h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary-core);
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+.panel-intro-block p {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--text-slate);
+    margin-bottom: 0;
+}
+
+.mini-trust-seal {
+    background: #ffffff;
+    border: 1px solid var(--soft-border);
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--primary-core);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mini-trust-seal i {
+    color: var(--accent-burnt);
+}
+
+/* 4. SEAMLESS CLEAN GRID LAYER ARCHITECTURE */
+.services-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.capability-premium-card {
+    background: #ffffff;
+    border: 1px solid var(--soft-border);
+    border-radius: 16px;
+    padding: 32px 24px;
+    transition: var(--transition-smooth);
+}
+
+.capability-premium-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(10, 37, 64, 0.04);
+    border-color: var(--electric-blue);
+}
+
+.cap-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+/* Luxury Multi-Gradient Settings */
+.bg-gradient-blue { background: linear-gradient(135deg, #007bff, #0056b3); }
+.bg-gradient-orange { background: linear-gradient(135deg, #ff6b35, #d44a16); }
+.bg-gradient-emerald { background: linear-gradient(135deg, #10b981, #059669); }
+.bg-gradient-amber { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.bg-gradient-purple { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+.bg-gradient-teal { background: linear-gradient(135deg, #14b8a6, #0f766e); }
+.bg-gradient-red { background: linear-gradient(135deg, #ef4444, #b91c1c); }
+.bg-gradient-navy { background: linear-gradient(135deg, #0a2540, #020c1b); }
+
+.capability-premium-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--primary-core);
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+}
+
+.capability-premium-card p {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--text-slate);
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   VIEWPORT SCALABILITY RIGOR
+   ========================================================================== */
+@media (max-width: 1200px) {
+    .services-capabilities-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 992px) {
+    .hero-deck-wrapper { grid-template-columns: 1fr; gap: 48px; }
+    .hero-deck-badge-frame { max-width: 550px; }
+    .panel-intro-block { grid-template-columns: 1fr; gap: 24px; }
+    .services-capabilities-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .matrix-control-deck { grid-template-columns: 1fr; gap: 16px; }
+    .hero-deck-intel h1 { font-size: 38px; letter-spacing: -1px; }
+}
+
+@media (max-width: 540px) {
+    .services-capabilities-grid { grid-template-columns: 1fr; }
+    .services-hero-deck, .services-interactive-matrix { padding: 80px 0; }
+    .quick-callout-card, .capability-premium-card { padding: 28px 20px; }
+    .segment-tab-btn { padding: 18px 20px; }
+}

@@ -1,0 +1,165 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Secure Live Fleet Scheduling | Service Today{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/booking.css' %}">
+{% endblock %}
+
+{% block content %}
+<!-- BOOKING PLATFORM SYSTEM ENGINE -->
+<section class="booking-system-platform">
+    <div class="container">
+        
+        <div class="booking-master-grid">
+            
+            <!-- LEFT ENGINE COLUMN: FORM FIELDS -->
+            <div class="booking-form-container">
+                <div class="booking-header-intel">
+                    <span class="live-pulse-badge"><span class="pulse-dot"></span> Real-Time Fleet Allocation</span>
+                    <h1>Lock In Your Priority Service Window</h1>
+                    <p>Select your operational parameters below. Our dispatch matrix immediately cross-references your sector with local response assets.</p>
+                </div>
+
+                <form action="#" method="POST" class="interactive-booking-engine">
+                    {% csrf_token %}
+                    
+                    <!-- STEP FRAME 1: ZONE PARAMETERS -->
+                    <div class="booking-form-step-block">
+                        <div class="step-indicator-strip">
+                            <span class="step-num">01</span>
+                            <h3>Location & Asset Segmentation</h3>
+                        </div>
+                        
+                        <div class="form-field-grid">
+                            <div class="form-input-node">
+                                <label>Street Address</label>
+                                <input type="text" name="address" placeholder="e.g. 42 Wallaby Way" required>
+                            </div>
+                            <div class="form-input-node">
+                                <label>Postcode / Suburb</label>
+                                <input type="text" name="suburb" placeholder="e.g. 4000 / Brisbane" required>
+                            </div>
+                        </div>
+
+                        <div class="form-input-node margin-top-20">
+                            <label>Service Allocation Type</label>
+                            <div class="custom-radio-deck">
+                                <label class="radio-card-option">
+                                    <input type="radio" name="allocation_class" value="residential" checked>
+                                    <div class="radio-card-intel">
+                                        <i class="fa-solid fa-house-chimney"></i>
+                                        <strong>Residential Systems</strong>
+                                    </div>
+                                </label>
+                                <label class="radio-card-option">
+                                    <input type="radio" name="allocation_class" value="commercial">
+                                    <div class="radio-card-intel">
+                                        <i class="fa-solid fa-building-office"></i>
+                                        <strong>Commercial Operations</strong>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP FRAME 2: TIME ANCHORING -->
+                    <div class="booking-form-step-block">
+                        <div class="step-indicator-strip">
+                            <span class="step-num">02</span>
+                            <h3>Preferred Dispatch Window</h3>
+                        </div>
+                        
+                        <div class="form-field-grid">
+                            <div class="form-input-node">
+                                <label>Target Date</label>
+                                <input type="date" name="target_date" required>
+                            </div>
+                            <div class="form-input-node">
+                                <label>Preferred Arrival Window</label>
+                                <select name="time_window" required>
+                                    <option value="early_morning">Early Morning (6:00 AM - 9:00 AM)</option>
+                                    <option value="morning">Morning Block (9:00 AM - 12:00 PM)</option>
+                                    <option value="afternoon">Afternoon Block (12:00 PM - 4:00 PM)</option>
+                                    <option value="emergency">Urgent Dispatch (As Soon As Possible)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP FRAME 3: OWNER RESPONSIBILITY -->
+                    <div class="booking-form-step-block">
+                        <div class="step-indicator-strip">
+                            <span class="step-num">03</span>
+                            <h3>Authorized Contact Data</h3>
+                        </div>
+                        
+                        <div class="form-field-grid">
+                            <div class="form-input-node">
+                                <label>First & Last Name</label>
+                                <input type="text" name="client_name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-input-node">
+                                <label>Direct Contact Phone</label>
+                                <input type="tel" name="client_phone" placeholder="0400 000 000" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-input-node margin-top-20">
+                            <label>Secure Contact Email</label>
+                            <input type="email" name="client_email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="execute-booking-btn">
+                        <span>Confirm Structural Fleet Request</span>
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- RIGHT ENGINE COLUMN: SIDEBAR METRICS -->
+            <div class="booking-sidebar-summary-panel">
+                <div class="sidebar-sticky-envelope">
+                    
+                    <!-- Trust Anchor Badge -->
+                    <div class="sidebar-trust-pillar-card">
+                        <div class="pillar-header">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h4>Upfront Integrity Lock</h4>
+                        </div>
+                        <p>We treat your time with enterprise-level precision. Every request is backed by our strict service guarantees:</p>
+                        
+                        <ul class="guarantees-bullet-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Zero Call-Out Slippage:</strong> If our field specialist breaks the committed window, we call ahead immediately.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Fixed Rate Blueprint:</strong> No arbitrary hourly billing. Detailed diagnostics occur before any repairs begin.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Fully Insured Assets:</strong> Your infrastructure is protected by our $20M Public Liability insurance.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Live Dispatch Metrics Feed -->
+                    <div class="live-activity-feed-card">
+                        <h5>Network Statistics</h5>
+                        <div class="metric-row-strip">
+                            <span>Active Field Specialists:</span>
+                            <span class="stat-value text-green">34 Active</span>
+                        </div>
+                        <div class="metric-row-strip">
+                            <span>Average Arrival Delta:</span>
+                            <span class="stat-value">42 Minutes</span>
+                        </div>
+                        <div class="metric-row-strip">
+                            <span>System Compliance Rating:</span>
+                            <span class="stat-value">100% Audited</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+{% endblock %}

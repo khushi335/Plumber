@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact & Dispatch | Service Today{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="contact-hero-engine">
+    <div class="container">
+        <div class="contact-grid-wrapper">
+            
+            <!-- LEFT: INTEL & TRUST BLOCK -->
+            <div class="contact-intel-panel">
+                <span class="status-pill"><i class="fa-solid fa-bolt"></i> Dispatch Center Active</span>
+                <h1>Direct Dispatch Authority</h1>
+                <p>Have an urgent site fault or planning a new installation? Connect directly with our operations team. We don't use call centers—you'll speak with a certified specialist who understands the technical scope of your site.</p>
+
+                <div class="contact-details-stack">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div>
+                            <h4>Operations Line</h4>
+                            <p>(02) 5550 1234</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Technical Inquiries</h4>
+                            <p>dispatch@servicetoday.com.au</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Regional HQ</h4>
+                            <p>128 Industrial Pkwy, Brisbane North</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dispatch-assurance-card">
+                    <h5>Our Response Promise</h5>
+                    <p>Submitting this form triggers a priority review. A local fleet specialist will verify your location and technical requirements within 2 business hours.</p>
+                </div>
+            </div>
+
+            <!-- RIGHT: CONVERSION FORM -->
+            <div class="contact-form-panel">
+                <form action="#" method="POST" class="modern-dispatch-form">
+                    {% csrf_token %}
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Contact Number</label>
+                            <input type="tel" name="phone" placeholder="0400 000 000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Service Category</label>
+                        <select name="service_type">
+                            <option value="residential">Residential Plumbing</option>
+                            <option value="commercial">Commercial/Industrial</option>
+                            <option value="hvac">HVAC & Heating</option>
+                            <option value="emergency">Emergency Leak/Fault</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Project Details</label>
+                        <textarea name="message" rows="5" placeholder="Briefly describe the site issue or installation requirement..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-dispatch-btn">
+                        Submit Dispatch Request <i class="fa-solid fa-arrow-right-long"></i>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}

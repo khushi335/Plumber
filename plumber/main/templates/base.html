@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Professional Plumbing Services | Australia{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    {% block extra_head %}
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+    <link rel="stylesheet" href="{% static 'css/service.css' %}">
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+    <link rel="stylesheet" href="{% static 'css/booking.css' %}">
+    {% endblock %}
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="topbar">
+            <div class="container topbar-inner">
+                <div class="topbar-left">
+                    <span><i class="fa-solid fa-phone"></i> <strong>1800 PLUMBER</strong> (24/7 Emergency)</span>
+                    <span class="desktop-only"><i class="fa-solid fa-location-dot"></i> Serving All Metro Areas</span>
+                </div>
+                <div class="topbar-right">
+                    <span class="badge"><i class="fa-solid fa-shield-halved"></i> Fully Licensed & Insured</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container navbar-inner">
+                <a href="{% url 'index' %}" class="logo">
+                    <i class="fa-solid fa-faucet-drip"></i> Aus<span>Plumb</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="{% url 'index' %}">Home</a></li>
+                    <li><a href="{% url 'about' %}">About</a></li>
+                    <li><a href="{% url 'service' %}" class="active">Services</a></li>
+                    <li><a href="{% url 'booking' %}">Book Online</a></li>
+                    <li><a href="{% url 'contact' %}">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#booking" class="btn btn-primary">Book Online</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="{% url 'index' %}" class="logo logo-light">
+                    <i class="fa-solid fa-faucet-drip"></i> Aus<span>Plumb</span>
+                </a>
+                <p>Providing premium residential and commercial plumbing solutions across Australia. Available 24/7 for urgent callouts.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#">Blocked Drains</a></li>
+                    <li><a href="#">Hot Water Systems</a></li>
+                    <li><a href="#">Emergency Repairs</a></li>
+                    <li><a href="#">Gas Fitting</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect With Us</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@ausplumb.com.au</p>
+                <p><i class="fa-solid fa-phone"></i> 1800 758 623</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AusPlumb. All Rights Reserved. Designed by Quantum Core.</p>
+            </div>
+        </div>
+    </footer>
+
+    {% block extra_js %}
+    <script src="{% static 'js/main.js' %}"></script>
+    {% endblock %}
+</body>
+</html>

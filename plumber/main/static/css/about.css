@@ -1,0 +1,405 @@
+/* ==========================================================================
+   2026 ASYMMETRICAL LUXURY TRUST & AUTHORITY CORE
+   ========================================================================== */
+
+:root {
+    --primary-deep: #0a2540;
+    --accent-orange: #ff6b35;
+    --clean-blue: #007bff;
+    --vivid-green: #10b981;
+    --text-slate: #486581;
+    --bg-matte: #f8fafc;
+    --radius-premium: 24px;
+    --card-shadow: 0 30px 60px rgba(10, 37, 64, 0.04);
+}
+
+/* 1. ASYMMETRICAL HERO MATRIX LAYOUT */
+.about-hero-asymmetric {
+    padding: 140px 0 100px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-split-engine {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 72px;
+    align-items: center;
+}
+
+.live-fleet-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0, 123, 255, 0.06);
+    padding: 8px 18px;
+    border-radius: 40px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--clean-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 28px;
+}
+
+.pulse-ring {
+    width: 8px;
+    height: 8px;
+    background: var(--clean-blue);
+    border-radius: 50%;
+    position: relative;
+}
+.pulse-ring::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--clean-blue);
+    border-radius: 50%;
+    animation: pillPulse 2s infinite ease-out;
+}
+
+.hero-left-intel h1 {
+    font-size: 52px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.hero-manifesto {
+    font-size: 17.5px;
+    line-height: 1.7;
+    color: var(--text-slate);
+    margin-bottom: 40px;
+}
+
+.metrics-asymmetric-row {
+    display: flex;
+    gap: 48px;
+    border-top: 1px solid rgba(10, 37, 64, 0.08);
+    padding-top: 32px;
+}
+
+.metric-node-box h3 {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.plus-accent {
+    color: var(--accent-orange);
+}
+
+.metric-node-box p {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-slate);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Glassmorphic Anchor Card Frame */
+.shield-glass-envelope {
+    background: var(--primary-deep);
+    border-radius: var(--radius-premium);
+    padding: 48px 40px;
+    color: #ffffff;
+    box-shadow: 0 40px 80px rgba(10, 37, 64, 0.15);
+    position: relative;
+}
+
+.shield-badge-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: var(--accent-orange);
+    margin-bottom: 32px;
+}
+
+.seal-header-tag {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-orange);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.shield-glass-envelope h4 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.shield-glass-envelope p {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+.shield-footer-strip {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.shield-footer-strip i {
+    color: var(--vivid-green);
+    margin-right: 4px;
+}
+
+/* 2. LAYERED TRUST ARCHITECTURE */
+.risk-reversal-matrix {
+    padding: 120px 0;
+    background-color: var(--bg-matte);
+}
+
+.matrix-section-title {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 64px;
+}
+
+.section-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--primary-deep);
+    background: rgba(10, 37, 64, 0.06);
+    padding: 6px 16px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.matrix-section-title h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    letter-spacing: -1px;
+    line-height: 1.15;
+}
+
+.guarantees-layered-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.layered-trust-card {
+    background: #ffffff;
+    border: 1px solid rgba(10, 37, 64, 0.05);
+    border-radius: var(--radius-premium);
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+/* High Contrast Accent Variant */
+.bg-card-dark {
+    background: var(--primary-deep);
+    border-color: var(--primary-deep);
+}
+.bg-card-dark .card-intel h3 { color: #ffffff; }
+.bg-card-dark .card-intel p { color: #94a3b8; }
+.bg-card-dark .card-status-bar { color: #ffffff; border-color: rgba(255,255,255,0.1); }
+.bg-card-dark .card-num-watermark { color: rgba(255,255,255,0.03); }
+
+.card-num-watermark {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    font-size: 48px;
+    font-weight: 900;
+    color: rgba(10, 37, 64, 0.03);
+    font-family: system-ui, sans-serif;
+    line-height: 1;
+}
+
+.card-icon-frame {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 32px;
+}
+.color-orange { background: rgba(255, 107, 53, 0.08); color: var(--accent-orange); }
+.color-blue { background: rgba(0, 123, 255, 0.08); color: var(--clean-blue); }
+.color-green { background: rgba(16, 185, 129, 0.08); color: var(--vivid-green); }
+
+.card-intel h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary-deep);
+    margin-bottom: 14px;
+    letter-spacing: -0.5px;
+}
+
+.card-intel p {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text-slate);
+    margin-bottom: 0;
+}
+
+.card-status-bar {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(10, 37, 64, 0.06);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-deep);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.layered-trust-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--card-shadow);
+}
+
+/* 3. TIMELINE LAYOUT FRAMEWORK */
+.industrial-timeline-section {
+    padding: 140px 0;
+    background: #ffffff;
+}
+
+.timeline-split-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.timeline-left-sticky {
+    position: sticky;
+    top: 60px;
+}
+
+.timeline-left-sticky h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    margin: 16px 0;
+    letter-spacing: -1px;
+    line-height: 1.15;
+}
+
+.timeline-left-sticky p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text-slate);
+}
+
+.timeline-right-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    position: relative;
+    padding-left: 40px;
+    border-left: 2px solid rgba(10, 37, 64, 0.06);
+}
+
+.flow-node-block {
+    position: relative;
+}
+
+.node-marker-element {
+    position: absolute;
+    left: -66px;
+    top: -2px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid var(--primary-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 5;
+}
+
+.flow-node-block:hover .node-marker-element {
+    background: var(--accent-orange);
+    border-color: var(--accent-orange);
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+.node-body-content h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-deep);
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+}
+
+.node-body-content p {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-slate);
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   VIEWPORT COMPLIANCE ENGINE
+   ========================================================================== */
+@keyframes pillPulse {
+    0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.4); }
+    70% { transform: scale(1.8); opacity: 0; box-shadow: 0 0 0 10px rgba(0, 123, 255, 0); }
+    100% { transform: scale(1); opacity: 0; }
+}
+
+@media (max-width: 1100px) {
+    .hero-split-engine { grid-template-columns: 1fr; gap: 56px; }
+    .shield-glass-envelope { max-width: 600px; }
+    .guarantees-layered-grid { grid-template-columns: 1fr; gap: 24px; }
+    .timeline-split-grid { grid-template-columns: 1fr; gap: 56px; }
+    .timeline-left-sticky { position: relative; top: 0; }
+}
+
+@media (max-width: 640px) {
+    .hero-left-intel h1 { font-size: 38px; letter-spacing: -1px; }
+    .matrix-section-title h2, .timeline-left-sticky h2 { font-size: 32px; letter-spacing: -0.5px; }
+    .about-hero-asymmetric { padding: 100px 0 60px; }
+    .risk-reversal-matrix, .industrial-timeline-section { padding: 80px 0; }
+    .shield-glass-envelope, .layered-trust-card { padding: 36px 24px; }
+    .shield-footer-strip { flex-direction: column; gap: 12px; }
+    .timeline-right-flow { padding-left: 28px; }
+    .node-marker-element { width: 36px; height: 36px; left: -47px; font-size: 12px; top: 2px; }
+    .metrics-asymmetric-row { gap: 24px; }
+    .metric-node-box h3 { font-size: 28px; }
+}

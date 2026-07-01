@@ -1,0 +1,368 @@
+/* ==========================================================================
+   2026 HIGH-CONVERSION DYNAMIC BOOKING PLATFORM ENGINE
+   ========================================================================== */
+
+:root {
+    --primary-core: #0a2540;
+    --accent-burnt: #ff6b35;
+    --electric-blue: #007bff;
+    --emerald-vivid: #10b981;
+    --text-slate: #486581;
+    --bg-matte: #f8fafc;
+    --border-cool: #e2e8f0;
+    --radius-premium: 20px;
+    --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.booking-system-platform {
+    padding: 140px 0 120px;
+    background: #ffffff;
+}
+
+.booking-master-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 64px;
+    align-items: start;
+}
+
+/* 1. LEFT ENGINE COLUMN FORM FIELDS */
+.live-pulse-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.08);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--emerald-vivid);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.pulse-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--emerald-vivid);
+    border-radius: 50%;
+    position: relative;
+}
+.pulse-dot::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--emerald-vivid);
+    border-radius: 50%;
+    animation: livePulse 2s infinite ease-out;
+}
+
+.booking-header-intel h1 {
+    font-size: 46px;
+    font-weight: 800;
+    color: var(--primary-core);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.booking-header-intel p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text-slate);
+    margin-bottom: 48px;
+}
+
+/* Form Steps Layout Engine */
+.booking-form-step-block {
+    background: #ffffff;
+    border: 1px solid rgba(10, 37, 64, 0.06);
+    border-radius: var(--radius-premium);
+    padding: 40px;
+    margin-bottom: 32px;
+    box-shadow: 0 10px 30px rgba(10, 37, 64, 0.02);
+}
+
+.step-indicator-strip {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid var(--bg-matte);
+    padding-bottom: 16px;
+}
+
+.step-num {
+    font-size: 12px;
+    font-weight: 800;
+    background: var(--primary-core);
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-indicator-strip h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--primary-core);
+    letter-spacing: -0.3px;
+}
+
+/* Adaptive Internal Inputs Matrix */
+.form-field-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.form-input-node {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-input-node label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary-core);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.form-input-node input,
+.form-input-node select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border-cool);
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    color: var(--primary-core);
+    background-color: #ffffff;
+    transition: var(--transition-smooth);
+}
+
+.form-input-node input:focus,
+.form-input-node select:focus {
+    outline: none;
+    border-color: var(--electric-blue);
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.08);
+}
+
+/* Custom Interactive Radio Toggle Cards */
+.custom-radio-deck {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.radio-card-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.radio-card-option input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.radio-card-intel {
+    border: 1px solid var(--border-cool);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #ffffff;
+    transition: var(--transition-smooth);
+}
+
+.radio-card-intel i {
+    font-size: 20px;
+    color: var(--text-slate);
+    transition: var(--transition-smooth);
+}
+
+.radio-card-intel strong {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-core);
+}
+
+.radio-card-option input:checked + .radio-card-intel {
+    border-color: var(--electric-blue);
+    background: rgba(0, 123, 255, 0.02);
+    box-shadow: 0 8px 24px rgba(0, 123, 255, 0.04);
+}
+
+.radio-card-option input:checked + .radio-card-intel i {
+    color: var(--accent-burnt);
+}
+
+.execute-booking-btn {
+    width: 100%;
+    background: var(--accent-burnt);
+    color: #ffffff;
+    border: none;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: var(--transition-smooth);
+    box-shadow: 0 16px 32px rgba(255, 107, 53, 0.15);
+}
+
+.execute-booking-btn:hover {
+    background: var(--primary-core);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(10, 37, 64, 0.15);
+}
+
+/* 2. RIGHT ENGINE COLUMN SIDEBAR METRICS */
+.booking-sidebar-summary-panel {
+    position: sticky;
+    top: 40px;
+}
+
+.sidebar-trust-pillar-card {
+    background: var(--primary-core);
+    color: #ffffff;
+    border-radius: var(--radius-premium);
+    padding: 36px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 30px 60px rgba(10, 37, 64, 0.08);
+}
+
+.pillar-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.pillar-header i {
+    font-size: 22px;
+    color: var(--accent-burnt);
+}
+
+.pillar-header h4 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+.sidebar-trust-pillar-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #94a3b8;
+    margin-bottom: 28px;
+}
+
+.guarantees-bullet-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.guarantees-bullet-list li {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #f1f5f9;
+    position: relative;
+    padding-left: 24px;
+}
+
+.guarantees-bullet-list li i {
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 14px;
+    color: var(--emerald-vivid);
+}
+
+.guarantees-bullet-list li strong {
+    color: #ffffff;
+    display: block;
+    margin-bottom: 2px;
+}
+
+/* Live Stats Component Block */
+.live-activity-feed-card {
+    background: var(--bg-matte);
+    border: 1px solid var(--border-cool);
+    border-radius: var(--radius-premium);
+    padding: 28px;
+}
+
+.live-activity-feed-card h5 {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--primary-core);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.metric-row-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(10, 37, 64, 0.04);
+    font-size: 13.5px;
+    color: var(--text-slate);
+    font-weight: 600;
+}
+
+.metric-row-strip:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.stat-value {
+    color: var(--primary-core);
+    font-weight: 700;
+}
+
+.stat-value.text-green {
+    color: var(--emerald-vivid);
+}
+
+/* ==========================================================================
+   UTILITY & STRUCTURAL VIEWPORT RIGOR
+   ========================================================================== */
+.margin-top-20 { margin-top: 20px; }
+
+@keyframes livePulse {
+    0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+    70% { transform: scale(2); opacity: 0; box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+    100% { transform: scale(1); opacity: 0; }
+}
+
+@media (max-width: 1100px) {
+    .booking-master-grid { grid-template-columns: 1fr; gap: 48px; }
+    .booking-sidebar-summary-panel { position: relative; top: 0; max-width: 650px; }
+}
+
+@media (max-width: 640px) {
+    .form-field-grid, .custom-radio-deck { grid-template-columns: 1fr; gap: 16px; }
+    .booking-header-intel h1 { font-size: 34px; letter-spacing: -0.5px; }
+    .booking-form-step-block { padding: 28px 20px; }
+    .booking-system-platform { padding: 100px 0 60px; }
+}

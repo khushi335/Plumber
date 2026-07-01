@@ -1,0 +1,178 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Professional Fleet Infrastructure & Services | Service Today{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/service.css' %}">
+{% endblock %}
+
+{% block content %}
+<!-- SECTION 1: ASYMMETRICAL SERVICES HERO -->
+<section class="services-hero-deck">
+    <div class="container hero-deck-wrapper">
+        <div class="hero-deck-intel">
+            <span class="fleet-status-pill"><i class="fa-solid fa-truck-mechanic"></i> Rapid Deployment Fleet Active</span>
+            <h1>Precision Plumbing & Infrastructure Engineering</h1>
+            <p class="hero-deck-lead">Whether safeguarding a residential property investment or deploying large-scale commercial continuous-flow solutions, our fully audited master technicians deliver zero-variance execution.</p>
+        </div>
+        <div class="hero-deck-badge-frame">
+            <div class="quick-callout-card">
+                <span class="callout-tag">Emergency Live Feed</span>
+                <h3>Need a local structural member on site now?</h3>
+                <p>Our response vehicles travel fully loaded with specialized equipment frames, resolving 95% of asset faults on the first dispatch.</p>
+                <a href="#services-matrix" class="primary-btn-accent">Explore Service Segments <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 2: THE INTERACTIVE SERVICES SEGMENT SWITCHER Matrix -->
+<section id="services-matrix" class="services-interactive-matrix">
+    <div class="container">
+        
+        <!-- Segment Control Tab Deck -->
+        <div class="matrix-control-deck">
+            <button class="segment-tab-btn active" data-target="residential-panel">
+                <i class="fa-solid fa-house-chimney"></i>
+                <div class="btn-lbl">
+                    <strong>Residential Home Systems</strong>
+                    <span>Property Asset Maintenance</span>
+                </div>
+            </button>
+            <button class="segment-tab-btn" data-target="commercial-panel">
+                <i class="fa-solid fa-building-office"></i>
+                <div class="btn-lbl">
+                    <strong>Commercial Operations</strong>
+                    <span>High-Capacity Architecture</span>
+                </div>
+            </button>
+        </div>
+
+        <!-- PANEL A: RESIDENTIAL INFRASTRUCTURE -->
+        <div id="residential-panel" class="matrix-panel-node active">
+            <div class="panel-intro-block">
+                <div class="intro-left">
+                    <span class="tagline-pill-blue">🏡 Domestic Operations</span>
+                    <h2>Need a home plumber?</h2>
+                    <p>At Laser Plumbing, our local structural members provide seamless engineering and workmanship for your brand-new home design, architectural modern renovations, or general preventative maintenance schedules.</p>
+                </div>
+                <div class="intro-right-seal">
+                    <div class="mini-trust-seal"><i class="fa-solid fa-certificate"></i> Verified Premium Australian Workmanship</div>
+                </div>
+            </div>
+
+            <div class="services-capabilities-grid">
+                <!-- Capability 1 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-blue"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Home Maintenance</h3>
+                    <p>Comprehensive leak localization, fixture calibration, and preventative pipe structural evaluations.</p>
+                </div>
+                <!-- Capability 2 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-orange"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3>New House Design & Install</h3>
+                    <p>Complete multi-level structural line plans, drain layouts, and fixture rough-ins for architectural designs.</p>
+                </div>
+                <!-- Capability 3 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-emerald"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                    <h3>HVAC & Heat Pumps</h3>
+                    <p>Ultra-efficient thermal climate installations and continuous-flow hot water upgrades.</p>
+                </div>
+                <!-- Capability 4 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-amber"><i class="fa-solid fa-hot-tub-person"></i></div>
+                    <h3>In-Slab & Central Heating</h3>
+                    <p>Hydronic radiant floor pipe layouts engineered for uniform heat distribution across concrete basements.</p>
+                </div>
+                <!-- Capability 5 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-purple"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                    <h3>Fire Sprinkler Systems</h3>
+                    <p>Life-safety compliance loops, high-pressure line checks, and automated suppression heads.</p>
+                </div>
+                <!-- Capability 6 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-teal"><i class="fa-solid fa-solar-panel"></i></div>
+                    <h3>Eco Solar & Rainwater</h3>
+                    <p>Sustainable gray-water storage tanks, harvest loops, and rooftop solar thermal elements.</p>
+                </div>
+                <!-- Capability 7 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-red"><i class="fa-solid fa-bore-hole"></i></div>
+                    <h3>Roofing & Drain Clearing</h3>
+                    <p>Hydro-jetting root removals, gutter optimization, and structural pipeline relining matrix.</p>
+                </div>
+                <!-- Capability 8 -->
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-navy"><i class="fa-solid fa-gas-pump"></i></div>
+                    <h3>Gas Fitting & Flow Installs</h3>
+                    <p>Certified low and high-pressure copper line welding, gas leak testing, and continuous bayonet setups.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL B: COMMERCIAL OPERATIONS -->
+        <div id="commercial-panel" class="matrix-panel-node">
+            <div class="panel-intro-block">
+                <div class="intro-left">
+                    <span class="tagline-pill-orange">🏢 Industrial Scale</span>
+                    <h2>Commercial Enterprise Engineering</h2>
+                    <p>Engineered for corporate real estate assets, medical clinics, and industrial manufacturing plants requiring continuous-flow plumbing networks and verified structural safety compliance.</p>
+                </div>
+                <div class="intro-right-seal">
+                    <div class="mini-trust-seal"><i class="fa-solid fa-gavel"></i> Certified Building Code Compliant</div>
+                </div>
+            </div>
+
+            <div class="services-capabilities-grid">
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-navy"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Trade Waste & Separation</h3>
+                    <p>Grease trap infrastructure, high-capacity chemical neutralizers, and regulatory discharge frameworks.</p>
+                </div>
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-blue"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3>Backflow Prevention (RPZD)</h3>
+                    <p>Annual certified containment valve diagnostics, legal dynamic tests, and government submission tracking.</p>
+                </div>
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-red"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <h3>Commercial Asset CCTV Leak Audits</h3>
+                    <p>High-resolution sewer internal line telemetry tracking to eliminate sub-surface foundation erosion risks.</p>
+                </div>
+                <div class="capability-premium-card">
+                    <div class="cap-icon-box bg-gradient-emerald"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Plant Room Infrastructure</h3>
+                    <p>Boiler loops, industrial water circulation manifolds, and high-pressure booster pump stations.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- NATIVE INTERACTIVE CONTROLLER SCRIPT -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tabs = document.querySelectorAll('.segment-tab-btn');
+        const panels = document.querySelectorAll('.matrix-panel-node');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const targetPanelId = this.getAttribute('data-target');
+
+                // Reset Active States
+                tabs.forEach(t => t.classList.remove('active'));
+                panels.forEach(p => p.classList.remove('active'));
+
+                // Append Active Structural States
+                this.classList.add('active');
+                document.getElementById(targetPanelId).classList.add('active');
+            });
+        });
+    });
+</script>
+{% endblock %}
